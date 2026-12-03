@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 44" fill="none">
+  <path
+    d="M20 2.5L35.5 7.8V19.6C35.5 29.5 28.9 37.3 20 41.2C11.1 37.3 4.5 29.5 4.5 19.6V7.8L20 2.5Z"
+    fill="#EDF4FF"
+    stroke="#0046C7"
+    stroke-width="1.8"
+    stroke-linejoin="round"
+  />
+  <!-- W -->
+  <path
+    d="M8.5 17.5L10.3 23.2L12.1 18.6L13.9 23.2L15.7 17.5"
+    stroke="#0046C7"
+    stroke-width="1.35"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Y -->
+  <path
+    d="M17.2 17.5L19.2 20.6M21.2 17.5L19.2 20.6V23.2"
+    stroke="#0046C7"
+    stroke-width="1.35"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Z -->
+  <path
+    d="M22.5 17.5H26.5L22.5 23.2H26.5"
+    stroke="#0046C7"
+    stroke-width="1.35"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- E (3 horizontal bars) -->
+  <line x1="28" y1="17.8" x2="32" y2="17.8" stroke="#0046C7" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="28" y1="20.35" x2="32" y2="20.35" stroke="#0046C7" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="28" y1="22.9" x2="32" y2="22.9" stroke="#0046C7" stroke-width="1.4" stroke-linecap="round" />
+</svg>
