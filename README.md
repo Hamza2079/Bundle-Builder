@@ -7,8 +7,8 @@ A data-driven React + TypeScript bundle builder prototype featuring a 4-step acc
 **Prerequisites:** Node.js `>= 18` and npm.
 
 ```bash
-git clone <your-repo-url>
-cd BundleBuilder
+git clone https://github.com/Hamza2079/Bundle-Builder.git
+cd Bundle-Builder
 npm install
 npm run dev
 ```
